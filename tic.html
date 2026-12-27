@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tic Tac Toe - Pink & Purple</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <div class="logo">✿ PLAY ZONE</div>
+
+            <h1>Tic <span>Tac</span> Toe</h1>
+
+            <p>A little game, a lot of fun!</p>
+        </header>
+
+        <div class="scoreboard">
+
+            <div class="score-card active" id="playerX">
+                <span>PLAYER X</span>
+                <h2 id="scoreX">0</h2>
+            </div>
+
+            <div class="score-card" id="playerO">
+                <span>PLAYER O</span>
+                <h2 id="scoreO">0</h2>
+            </div>
+
+        </div>
+
+        <div class="status" id="status">
+            Player X's Turn
+        </div>
+
+        <div class="board" id="board">
+
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="restartBtn">
+                ↻ Restart Round
+            </button>
+
+            <button id="newGameBtn">
+                New Game
+            </button>
+
+        </div>
+
+        <footer>
+            Made with ♥ for fun
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
